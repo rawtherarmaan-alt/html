@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[type="range"]{
+            width: 80%;
+        }
+    </style>
+</head>
+<body>
+    <h1>Form inputs</h1>
+    <form action="">
+        <div>
+            <label for="">search type</label>
+            <input type="search" name="" id=""><!-- hello world = hello+world (query)-->
+        </div>
+        <div>
+            <label for="">color type</label>
+            <input type="color" name="" id="">
+        </div>
+        <div>
+            <label for="">url(web address) type</label>
+            <input type="url" name="" id=""placeholde="http://xyz.com">
+        </div>
+        <div>
+            <label for="">range type</label>
+            <input type="range" name="weight" id="weight"vlaue="10"min="10"max="100">
+            <h4 id="out"></h4>
+        </div>
+    </form>
+
+    <script>
+        let wgt =document.getElementById("weight")
+        let out =document.getElementById("out")
+
+        wgt.onchange=function(event){
+            //out.innerText = event.target.value;
+            out.innerText = wgt.value;
+        }
+    </script>
+</body>
+</html>

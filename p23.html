@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset{
+            width: 50%;
+        }
+        div{
+            margin: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend>Employee Details</legend>
+            <div>
+                <label for="">firstname</label>
+                <input type="text" name="firstname" id="firstname" required>
+            </div>
+            <div>
+                <label for="">lastname</label>
+                <input type="text" name="lastname" id="lastname" required>
+            </div>
+
+            <div>
+                <label for="">gender</label><br>
+                <input type="radio" name="gender" id="gender"value="Male">male
+                <input type="radio" name="gender" id="gender"value="Female">Female
+            </div>
+
+            <div>
+                <label for="desg">Designation</label>
+                <input type="text" name="desg" id="desg"required>
+            </div>
+
+            <div>
+                <label for="Phone">Phone Number</label>
+                <input type="number" name="Phone" id="Phone"required>
+            </div>
+
+            <div>
+                <input type="submit" value="submit">
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>

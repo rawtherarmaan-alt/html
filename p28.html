@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Dialog tag</h1>
+
+    <button id="showBtn">Show Dialog</button>
+
+    <dialog id="blk">
+        <h1>Logout alert</h1>
+        <p>Are you sure to logout?</p>
+        <div>
+            <button id="noBtn">No</button>
+            <button id="yesBtn">Yes</button>
+        </div>
+    </dialog>
+
+    <script>
+        let shBtn=document.getElementById("showBtn")
+        let yesBtn=document.getElementById("yesBtn")
+        let noBtn=document.getElementById("noBtn")
+        let blk=document.getElementById("blk")
+
+        shBtn.onclick=function(){
+            blk.show()
+        }
+        yesBtn.onclick=function(){
+            blk.close()
+            alert("You are successfully logout..")
+        }
+        noBtn.onclick=function(){
+            blk.close()
+        }
+        </script>
+</body>
+</html>
